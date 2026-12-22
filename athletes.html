@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athletes | Brave Mountaineers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Rajdhani:wght@600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="">
+      <span>Brave Mountaineers</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="athletes.html">Athletes</a>
+      <a href="hall-of-fame.html">Hall of Fame</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="events.html">Events</a>
+      <a href="news.html">News</a>
+      <a href="officers.html">Officers</a>
+      <a href="merchandise.html">Merchandise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="block">
+  <h1>Our athletes</h1>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search by name" aria-label="Search by name">
+    <select id="discipline" aria-label="Filter by discipline">
+      <option value="">All disciplines</option>
+      <option>Discipline 1</option>
+      <option>Discipline 2</option>
+    </select>
+  </div>
+  <div class="grid">
+    <article class="athlete" data-discipline="Discipline 1">
+      <div class="photo">Photo</div>
+      <h3>Athlete One</h3>
+      <p>Discipline 1, active</p>
+      <a class="link" href="athlete-1.html">View profile</a>
+    </article>
+    <article class="athlete" data-discipline="Discipline 2">
+      <div class="photo">Photo</div>
+      <h3>Athlete Two</h3>
+      <p>Discipline 2, inactive</p>
+    </article>
+  </div>
+</main>
+
+  <footer id="contact">
+    <p class="footer-title">Brave Mountaineers</p>
+    <p>Established 2023</p>
+    <p>Email and Facebook page coming soon</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
