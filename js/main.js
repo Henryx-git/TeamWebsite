@@ -22,4 +22,14 @@ function filterAthletes() {
 if (search) {
   search.addEventListener("input", filterAthletes);
   discipline.addEventListener("change", filterAthletes);
+  const watcher = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("reveal");
+      watcher.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+
+document.querySelectorAll(".sport, .spotlight img, .spotlight div, .join h2").forEach((item) => watcher.observe(item));
 }
