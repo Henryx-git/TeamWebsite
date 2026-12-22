@@ -13,7 +13,7 @@ function filterAthletes() {
   document.querySelectorAll(".athlete").forEach((card) => {
     const name = card.querySelector("h3").textContent.toLowerCase();
     const matchesName = name.includes(search.value.toLowerCase());
-    const matchesDiscipline = !discipline.value || card.dataset.discipline === discipline.value;
+    const matchesDiscipline = !discipline.value || card.dataset.discipline.includes(discipline.value);
     card.hidden = !(matchesName && matchesDiscipline);
   });
 }
