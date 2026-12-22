@@ -1,0 +1,36 @@
+.welcome { position: relative; overflow: hidden; min-height: 85vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 4rem 6vw; }
+.welcome::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(16,23,19,0.65), rgba(11,36,26,0.9)), url("../images/team.jpg") center / cover, #174A35; animation: zoom 12s ease-out both; }
+.welcome > * { position: relative; }
+.welcome img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 3px solid var(--gold); margin-bottom: 1.5rem; }
+.welcome h1 { max-width: 14ch; font-size: clamp(2.3rem, 7vw, 5.5rem); text-transform: uppercase; }
+.welcome p { max-width: 48ch; font-size: 1.15rem; }
+
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+.btn { display: inline-block; padding: 0.9rem 1.6rem; background: var(--gold); border: 1px solid var(--gold); color: var(--obsidian); font-weight: 600; transition: 0.3s; }
+.btn:hover { transform: translateY(-3px); color: var(--obsidian); }
+.btn.outline { background: transparent; color: var(--ivory); }
+.btn.outline:hover { color: var(--gold); }
+
+.sports { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.sport { min-height: 240px; display: flex; flex-direction: column; justify-content: flex-end; padding: 2rem; border: 1px solid var(--gold); background: linear-gradient(160deg, var(--green), var(--obsidian)); transition: transform 0.3s; }
+.sport:hover { transform: translateY(-8px); }
+.sport h3 { font-size: 2rem; color: var(--gold); }
+
+.spotlight { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4rem; }
+.spotlight img { width: min(100%, 360px); aspect-ratio: 4 / 5; object-fit: cover; border: 6px solid var(--gold); }
+.big { font: 600 clamp(3rem, 9vw, 7rem)/1 "Rajdhani", sans-serif; color: var(--green); }
+.join { text-align: center; }
+
+@keyframes zoom { from { transform: scale(1.15); } to { transform: scale(1); } }
+@keyframes rise { from { opacity: 0; translate: 0 40px; } to { opacity: 1; translate: 0 0; } }
+.welcome > *, .reveal { animation: rise 0.9s ease backwards; }
+
+@media (max-width: 600px) {
+  .welcome img { width: 110px; height: 110px; }
+  .actions .btn { width: 100%; text-align: center; }
+  .spotlight { text-align: center; gap: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
