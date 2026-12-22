@@ -67,4 +67,30 @@ summary { cursor: pointer; margin: 0.5rem 0; }
   .brand { font-size: 1.05rem; }
   .filters input, .filters select { width: 100%; }
   .featured { grid-template-columns: repeat(auto-fill, minmax(220px, 300px)); }
+  /* Homepage layout */
+.home-hero { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: 4rem; background: linear-gradient(135deg, var(--forest), var(--green)); }
+.home-hero p { max-width: 45ch; font-size: 1.15rem; }
+.hero-logo { width: 100%; max-width: 380px; justify-self: center; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.btn { display: inline-block; padding: 0.9rem 1.6rem; background: var(--gold); border: 1px solid var(--gold); color: var(--obsidian); font-weight: 600; }
+.btn:hover { background: transparent; }
+.btn.outline { background: transparent; color: var(--ivory); }
+.light .btn:hover { color: var(--obsidian); }
+
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 2rem 8vw; background: var(--obsidian); border-block: 1px solid var(--gold); }
+.facts strong { display: block; color: var(--gold); font: 600 2.2rem "Rajdhani", sans-serif; }
+
+.split { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: center; }
+.split img.photo { max-width: 380px; margin: 0; }
+.lead { font-size: 1.5rem; }
+.medals { list-style: none; margin: 1.5rem 0; }
+.medals li { display: flex; gap: 1.5rem; padding: 0.8rem 0; border-bottom: 1px solid var(--green); }
+.medals strong { color: var(--gold); }
+.banner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2rem; }
+.banner h2 { margin: 0; }
+
+@media (max-width: 800px) {
+  .home-hero, .split, .facts { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-logo { max-width: 220px; grid-row: 1; }
+}
 }
