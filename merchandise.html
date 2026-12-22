@@ -6,6 +6,7 @@
    <title>Merchandise | Brave Mountaineers</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Rajdhani:wght@600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/shop.css">
 </head>
 <body>
   <header class="site-header">
@@ -28,40 +29,25 @@
     </nav>
   </header>
 
-  <main class="block light">
-  <h1>Merchandise</h1>
-  <p>Wear the pride. Carry the legacy.</p>   
-  <figure class="merch-banner">
-  <img src="images/merch.png" alt="Brave Mountaineers merchandise: shirt, jacket, bags, tumbler, cap, and accessories">
-  <figcaption>Concept designs. Actual products may look different.</figcaption>
-</figure>
+  <main class="shop">
+  <img class="shop-banner" src="images/merch.png" alt="Brave Mountaineers merchandise collection">
+  <h1>Team store</h1>
+  <p>Wear the pride. Carry the legacy. Product images are concept designs.</p>
+  <input id="shopSearch" type="search" placeholder="Search products" aria-label="Search products">
+  <div id="chips" class="chips"></div>
+  <div id="items" class="items"></div>
 
-  <div class="grid products">
-    <article>
-      <div class="photo">Photo</div>
-      <h3>Team T-shirt</h3>
-      <p>Price to be announced</p>
-      <details>
-        <summary>View details</summary>
-        <p>[Description]</p>
-        <p>Colors: forest green, black. Sizes: S to XL.</p>
-        <p>Personalization: name printing.</p>
-      </details>
-      <a class="link" href="mailto:youremail@example.com?subject=Inquiry: Team T-shirt">Inquire</a>
-    </article>
-    <article>
-      <div class="photo">Photo</div>
-      <h3>Tumbler</h3>
-      <p>Price to be announced</p>
-      <details>
-        <summary>View details</summary>
-        <p>[Description]</p>
-        <p>Colors: ivory, forest green.</p>
-        <p>Personalization: name engraving.</p>
-      </details>
-      <a class="link" href="mailto:youremail@example.com?subject=Inquiry: Tumbler">Inquire</a>
-    </article>
-  </div>
+  <dialog id="product">
+    <button id="close" type="button" aria-label="Close">✕</button>
+    <div id="bigPic" class="pic"></div>
+    <h2 id="name"></h2>
+    <p class="price">Price to be announced</p>
+    <label>Color <select id="color"><option>Forest green</option><option>Black</option></select></label>
+    <label id="sizeRow">Size <select id="size"><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+    <label>Quantity <input id="qty" type="number" min="1" value="1"></label>
+    <label>Name to personalize (optional) <input id="custom" maxlength="20"></label>
+    <a id="send" class="buy" href="#">Send inquiry by email</a>
+  </dialog>
 </main>
 
   <footer id="contact">
@@ -71,5 +57,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
 </body>
 </html>

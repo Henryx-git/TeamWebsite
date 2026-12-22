@@ -1,0 +1,21 @@
+.shop { background: var(--ivory); color: var(--obsidian); padding: 2rem 5vw 4rem; }
+.shop-banner { display: block; width: 100%; max-width: 1100px; margin: 0 auto 2rem; }
+.shop h1 { font-size: 2.5rem; }
+#shopSearch { width: 100%; padding: 1rem; margin: 1.5rem 0 1rem; border: 2px solid var(--green); font: inherit; }
+.chips { display: flex; gap: 0.5rem; overflow-x: auto; margin-bottom: 1.5rem; }
+.chips button { padding: 0.5rem 1.2rem; border: 1px solid var(--green); background: transparent; cursor: pointer; white-space: nowrap; }
+.chips .active { background: var(--green); color: var(--ivory); }
+.items { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.item { background: white; border: 1px solid #d5d9d0; text-align: left; font: inherit; color: inherit; cursor: pointer; transition: 0.3s; }
+.item:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: 0 12px 24px rgba(11,36,26,0.2); }
+.item strong, .item span:last-child { display: block; padding: 0.4rem 0.8rem; }
+.pic { aspect-ratio: 1; background: url("../images/merch.png") no-repeat; }
+.price { color: #7a5c22; font-weight: 600; }
+#product { margin: auto; width: min(92vw, 420px); padding: 1.5rem; border: 2px solid var(--gold); }
+#product::backdrop { background: rgba(11,36,26,0.8); }
+#product label { display: block; margin: 0.6rem 0; }
+#product select, #product input { width: 100%; padding: 0.5rem; font: inherit; }
+#close { float: right; border: 0; background: none; font-size: 1.5rem; cursor: pointer; }
+#bigPic { width: 70%; margin: 0 auto 1rem; }
+.buy { display: block; margin-top: 1rem; padding: 0.9rem; text-align: center; background: var(--green); color: var(--ivory); }
+@media (max-width: 600px) { .items { grid-template-columns: 1fr 1fr; gap: 0.6rem; } }
