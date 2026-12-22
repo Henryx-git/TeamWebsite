@@ -93,4 +93,7 @@ summary { cursor: pointer; margin: 0.5rem 0; }
   .home-hero, .split, .facts { grid-template-columns: 1fr; gap: 2rem; }
   .hero-logo { max-width: 220px; grid-row: 1; }
 }
+.merch-banner { margin: 2rem 0; }
+.merch-banner img { display: block; width: 100%; height: auto; border: 1px solid var(--gold); }
+.merch-banner figcaption { margin-top: 0.5rem; font-size: 0.85rem; }
 }
