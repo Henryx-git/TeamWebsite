@@ -66,4 +66,5 @@ summary { cursor: pointer; margin: 0.5rem 0; }
   h2 { font-size: 1.6rem; }
   .brand { font-size: 1.05rem; }
   .filters input, .filters select { width: 100%; }
+  .featured { grid-template-columns: repeat(auto-fill, minmax(220px, 300px)); }
 }
